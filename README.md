@@ -75,14 +75,17 @@ http://localhost/php_mysql_seminer_takip/index.php
 ## Ekran Görüntüleri
 
 ### Giriş Ekranı
-![Giriş Ekranı](assets/screenshots/GİRİŞ.png)
+![Giriş Ekranı](php_mysql_seminer_takip/assets/screenshots/GİRİŞ.png)
 
 ### Kayıt Ekranı
-![Kayıt Ekranı](assets/screenshots/KAYIT.png)
+![Kayıt Ekranı](php_mysql_seminer_takip/assets/screenshots/KAYIT.png)
 
-### Kullanıcı Paneli
-![Kullanıcı Paneli](assets/screenshots/SEMİNER_KAYITLARI.png)
-![Kullanıcı Paneli](assets/screenshots/SEMİNER_EKLE.png)
+### Seminer Kayıtları
+![Seminer Kayıtları](php_mysql_seminer_takip/assets/screenshots/SEMİNER_KAYITLARI.png)
+
+### Seminer Ekleme Ekranı
+![Seminer Ekleme Ekranı](php_mysql_seminer_takip/assets/screenshots/SEMİNER_EKLE.png)
+
 
 ## Video Anlatım Bağlantısı
 
