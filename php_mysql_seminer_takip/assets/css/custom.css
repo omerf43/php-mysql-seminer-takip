@@ -1,0 +1,12 @@
+.app-hero {
+    min-height: 360px;
+}
+
+.card-hover:hover {
+    transform: translateY(-2px);
+    transition: 0.2s ease-in-out;
+}
+
+textarea.form-control {
+    min-height: 120px;
+}
